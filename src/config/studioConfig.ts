@@ -41,7 +41,7 @@ export const STUDIO_CONFIG = {
     tattooStarting: '₹1,000',
     tattooLabel: 'Professional Tattoos Starting From',
     piercingStarting: '₹500',
-    piercingLabel: 'Precise Piercings Starting From',
+    piercingLabel: 'Piercing Starting at',
     aboutStatement:
       'Open daily from 10 AM to 8 PM, our studio features highly experienced artists. We offer professional tattoos starting at 1,000 rupees and precise piercings starting from 500 rupees.',
   },
@@ -87,6 +87,81 @@ export const STUDIO_CONFIG = {
     heading: 'Meet Our Tattoo & Piercing Artists',
     description:
       'Fashion Tattoo Studio is powered by a dedicated collective of highly experienced, full-time tattoo and piercing professionals united by a commitment to bespoke custom art and hospital-grade safety. Every session begins with collaborative skin-mapped design and is executed with single-use sterile cannulated needles, autoclave-verified equipment, and medical-grade barrier protocols so every client leaves with enduring artwork and complete peace of mind.',
+  },
+
+  piercingParallax: {
+    kicker: 'Precision Piercings · Cannulated Needles',
+    heading: 'Ear, Nose & Navel Piercings Engineered for Healing.',
+    description:
+      'Every piercing is performed exclusively with single-use, laser-beveled metallic cannulated needles and implant-grade jewelry—delivering clean tissue alignment, zero blunt-force trauma, and customized pricing starting at ₹500.',
+    basePriceDisplay: '₹500',
+    depthBackdropImage: '/src/assets/images/piercing_dynamic_3d_render_1796019560301.jpg',
+    models: [
+      {
+        id: 'piercing-ear',
+        category: 'Ear & Cartilage',
+        title: 'Curated Lobe, Helix & Conch',
+        startingPrice: 'Customized Price',
+        needleSpec: '18G – 16G Cannulated Needle',
+        description:
+          'Precision ear styling from classic lobes to upper helix and conch placements with minimal swelling.',
+        image: '/src/assets/images/piercing_model_ear_3d_1796019879387.jpg',
+      },
+      {
+        id: 'piercing-nose',
+        category: 'Nose & Septum',
+        title: 'Nostril Stud, Hoop & Septum',
+        startingPrice: 'Customized Price',
+        needleSpec: '20G – 16G Cannulated Needle',
+        description:
+          'Anatomically angled nostril and sweet-spot septum piercings paired with mirror-polished surgical titanium.',
+        image: '/src/assets/images/piercing_model_nose_3d_1796019879723.jpg',
+      },
+      {
+        id: 'piercing-navel',
+        category: 'Navel & Body',
+        title: 'Belly Button Curved Barbell',
+        startingPrice: 'Customized Price',
+        needleSpec: '14G Cannulated Needle',
+        description:
+          'Smooth single-pass navel piercings balanced to your natural curve with internally threaded curved barbells.',
+        image: '/src/assets/images/piercing_model_navel_3d_1796019881135.jpg',
+      },
+    ],
+    customPricingTiers: [
+      {
+        id: 'ear-lobe',
+        label: 'Ear & Lobe',
+        basePrice: 500,
+        needleGauge: '18G Cannulated',
+        placement: 'Ear / Nose / Body Piercing',
+      },
+      {
+        id: 'nose-nostril',
+        label: 'Nostril Stud',
+        basePrice: 500,
+        needleGauge: '20G Cannulated',
+        placement: 'Ear / Nose / Body Piercing',
+      },
+      {
+        id: 'helix-septum',
+        label: 'Helix / Septum',
+        basePrice: 800,
+        needleGauge: '16G Cannulated',
+        placement: 'Ear / Nose / Body Piercing',
+      },
+      {
+        id: 'navel-belly',
+        label: 'Navel / Belly Button',
+        basePrice: 1000,
+        needleGauge: '14G Cannulated',
+        placement: 'Ear / Nose / Body Piercing',
+      },
+    ],
+    jewelryFinishes: [
+      { id: 'surgical-steel', label: '316L Surgical Steel', addOn: 0 },
+      { id: 'anodized-titanium', label: 'Anodized Titanium', addOn: 300 },
+    ],
   },
 
   bookingSpecialists: [

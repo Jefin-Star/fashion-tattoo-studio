@@ -63,6 +63,18 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href="#piercings"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    scrollTo('#piercings');
+                  }}
+                  className="hover:text-white transition-colors"
+                >
+                  Piercings
+                </a>
+              </li>
+              <li>
+                <a
                   href="#portfolio"
                   onClick={(e) => {
                     e.preventDefault();

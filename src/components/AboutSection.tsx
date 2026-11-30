@@ -28,8 +28,8 @@ export function AboutSection() {
             <p className="text-sm sm:text-base text-zinc-400 leading-relaxed max-w-2xl">
               Whether you are commissioning your very first minimalist wrist piece or planning a
               multi-session realism sleeve, our Edappal studio pairs calm consultation rooms with
-              sealed single-use cannulated needle cartridges, vegan-friendly professional pigments, and thorough
-              aftercare guidance.
+              sealed single-use cannulated needle cartridges, vegan-friendly professional pigments,
+              and thorough aftercare guidance.
             </p>
           </div>
         </div>

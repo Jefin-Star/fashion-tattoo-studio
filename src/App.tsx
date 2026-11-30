@@ -7,6 +7,7 @@ import { useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { HeroSection } from './components/HeroSection';
 import { AboutSection } from './components/AboutSection';
+import { PiercingParallaxSection } from './components/PiercingParallaxSection';
 import { PortfolioSection } from './components/PortfolioSection';
 import { BookingSection } from './components/BookingSection';
 import { ContactSection } from './components/ContactSection';
@@ -37,6 +38,7 @@ export default function App() {
       <main className="flex-1">
         <HeroSection />
         <AboutSection />
+        <PiercingParallaxSection onBookPiercing={handleBookPiece} />
         <PortfolioSection onBookPiece={handleBookPiece} />
         <BookingSection
           preselectedArtist={preselectedArtist}

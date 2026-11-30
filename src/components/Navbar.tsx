@@ -4,6 +4,7 @@ import { STUDIO_CONFIG } from '../config/studioConfig';
 
 const NAV_LINKS = [
   { label: 'Studio', href: '#about' },
+  { label: 'Piercings', href: '#piercings' },
   { label: 'Portfolio', href: '#portfolio' },
   { label: 'Consultation', href: '#booking' },
   { label: 'Contact', href: '#contact' },
